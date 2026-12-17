@@ -1,0 +1,133 @@
+# mochen (墨塵獨行) — Omarchy Shell surface tokens
+# Frosted aged-vellum top bar, deep sumi espresso ink, antique gold selections,
+# and cinnabar artist-chop active highlights.
+
+[bar]
+background = "#eadcc2"
+background-alpha = 0.85
+text = "#2b2118"
+active = "#a63a2a"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(b84a32ee) rgba(c49245ee) 45deg"
+active-border-foreground = "#b84a32"
+
+[controls]
+normal-color = "#2b2118"
+normal-fill-alpha = 0.04
+normal-border = "#725e4a"
+normal-border-width = 1
+normal-border-alpha = 0.35
+hover-cursor-color = "#96661c"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border = "#96661c"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.45
+focus-color = "#a63a2a"
+focus-fill-alpha = 0.12
+focus-border = "#b84a32"
+focus-border-width = 1
+focus-border-alpha = 0.75
+selected-color = "#a63a2a"
+selected-fill-alpha = 0.16
+selected-border = "#b84a32"
+selected-border-width = 1
+selected-border-alpha = 0.65
+pressed-fill-alpha = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#f4ecd8"
+background-alpha = 0.94
+text = "#2b2118"
+border = "hyprland.active-border"
+border-alpha = 1.0
+border-width = 1
+
+[tooltip]
+background = "#faf5e8"
+background-alpha = 0.96
+text = "#2b2118"
+border = "#cbb796"
+border-alpha = 1.0
+
+[notifications]
+background = "#f4ecd8"
+background-alpha = 0.92
+text = "#2b2118"
+border = "#b84a32"
+border-alpha = 0.92
+border-width = 2
+countdown = "#c49245"
+
+[launcher]
+background = "#f4ecd8"
+background-alpha = 0.94
+text = "#2b2118"
+border = "#b84a32"
+border-alpha = 0.90
+scrim = "#2b2118"
+scrim-alpha = 0.22
+selected-background = "#e5cfa7"
+selected-background-alpha = 0.95
+selected-text = "#2b2118"
+selected-border = "#b84a32"
+selected-border-alpha = 0.75
+
+[menu]
+background = "#f4ecd8"
+background-alpha = 0.95
+text = "#2b2118"
+border = "#cbb796"
+border-alpha = 1.0
+scrim = "#2b2118"
+scrim-alpha = 0.22
+selected-background = "#e5cfa7"
+selected-background-alpha = 0.95
+selected-text = "#a63a2a"
+selected-border = "#b84a32"
+selected-border-alpha = 0.70
+
+[polkit]
+background = "#f4ecd8"
+background-alpha = 0.96
+text = "#2b2118"
+text-error = "#a63a2a"
+border = "hyprland.active-border"
+border-error = "#a63a2a"
+border-alpha = 1.0
+scrim = "#2b2118"
+scrim-alpha = 0.26
+accent = "#a63a2a"
+
+[lock]
+background = "#f4ecd8"
+background-alpha = 0.88
+text = "#2b2118"
+placeholder = "#725e4a"
+text-error = "#a63a2a"
+border = "hyprland.active-border"
+border-active = "#b84a32"
+border-error = "#a63a2a"
+border-alpha = 1.0
+selection = "#c49245"
+selection-alpha = 0.38
+
+[image-picker]
+scrim = "#2b2118"
+scrim-alpha = 0.30
+text = "#2b2118"
+selected-border = "#b84a32"
+selected-border-alpha = 1.0
+unselected-border = "#725e4a"
+unselected-border-alpha = 0.35

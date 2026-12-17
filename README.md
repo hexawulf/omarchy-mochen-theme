@@ -1,0 +1,156 @@
+# mochen: 墨塵獨行 (*Mòchén Dúxíng*)
+
+> "Solitary Walk Through Ink and Dust." A warm earthen light theme for [Omarchy](https://omarchy.org/), inspired by sumi-e ink wash on aged rice paper.
+
+![mochen calligraphy concept artwork](previews/concept.jpg)
+
+## The story of *Mòchén Dúxíng*
+
+At sunrise, pale amber mist gathers along a narrow valley river between dark espresso mountain peaks. Above the far ridge, a muted ochre moon hangs low while small birds cross the warm haze. As the peaks recede toward the center, deep umber brushwork softens into light watercolor washes and empty aged parchment.
+
+Out on the wide earthen plain to the right, a solitary bronze robot walks away from the mountains. Its worn matte-clay shell blends with the ink wash, and a faint line of footprints fades into the paper behind it. Ahead stands a single ancient, twisted pine tree. In the bottom margin, a small cinnabar-red artist chop marks the corner of the scroll.
+
+That quiet journey is **墨塵獨行 (*Mòchén Dúxíng*)**, a solitary walk through ink and dust.
+
+**mochen** brings that warm paper stillness to your desktop. Aged parchment surfaces (`#F4ECD8` and `#EADCC2`) keep long sessions soft on the eyes with zero cool gray glare. Deep sumi-e espresso ink (`#2B2118`) holds crisp contrast, antique ochre (`#E5CFA7`) marks selections, and one traditional cinnabar seal accent (`#A63A2A`) carries focus.
+
+---
+
+## Previews
+
+| Scroll title artwork (`墨塵獨行`) | Palette and contrast preview (`omarchy agent look`) |
+|---|---|
+| ![mochen scroll artwork](previews/concept.jpg) | ![mochen palette preview](previews/palette.png) |
+
+### Boot and theme-switch intro
+
+Omarchy 4.5 and newer play [`backgrounds/intros/1-mochen.mp4`](backgrounds/intros/1-mochen.mp4) automatically at login or when you switch to **mochen**. Warm amber valley mist drifts across the aged parchment and clears onto the mountains, pine tree, and solitary robot. Select the preview below for the full 2560x1440 video.
+
+[![mochen amber-mist intro preview](previews/intro-mochen.webp)](backgrounds/intros/1-mochen.mp4)
+
+---
+
+## Installation and activation
+
+### 1. Install and activate the theme
+
+```bash
+omarchy theme install https://github.com/hexawulf/omarchy-mochen-theme.git
+omarchy theme set mochen
+```
+
+You can also install from the Omarchy menu. Open **Install > Style > Theme**, paste the repository URL, and choose **Mochen** under **Style > Theme** (`Super + Ctrl + Shift + Space`).
+
+### 2. Optional Hyprland window metrics
+
+For security, `omarchy theme install` ignores `.lua` files from cloned repositories. Omarchy still applies active and inactive window border colors (`#B84A32` to `#C49245`, inactive `#CBB796`) directly from `colors.toml`. To add `10px` rounded corners, airy gaps, and soft warm shadows, put this block in `~/.config/hypr/looknfeel.lua`:
+
+```lua
+hl.config({
+  general = {
+    gaps_in = 6,
+    gaps_out = 12,
+  },
+  decoration = {
+    rounding = 10,
+    shadow = {
+      enabled = true,
+      range = 20,
+      render_power = 3,
+      color = "rgba(2b211826)",
+      color_inactive = "rgba(2b211814)",
+    },
+  },
+})
+```
+
+Then reload Hyprland:
+
+```bash
+hyprctl reload && hyprctl configerrors
+```
+
+### 3. Ghostty warm parchment theme (`Mochen`)
+
+[`extras/ghostty/Mochen`](extras/ghostty/Mochen) is a standalone warm earthen light theme for Ghostty. It lives under `extras/ghostty/` so `omarchy theme install` keeps it cleanly with no root terminal-config warnings.
+
+Install it from your local Omarchy theme folder:
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp ~/.config/omarchy/themes/mochen/extras/ghostty/Mochen ~/.config/ghostty/themes/Mochen
+```
+
+Then select it in `~/.config/ghostty/config`:
+
+```ini
+theme = Mochen
+```
+
+If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comment out the `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line or map `mochen` inside an Omarchy `theme-set` hook. Reload open Ghostty windows with `omarchy-restart-terminal`.
+
+---
+
+## Warm earthen palette (OKLCH and hex)
+
+Every surface, ink, and pigment draws from the aged rice paper, sumi-e mountains, amber mist, and cinnabar chop of `backgrounds/1-mochen.jpg`, with no cool grays or neon blues. Primary ink (`#2B2118`) reaches 13.38:1 WCAG contrast on `#F4ECD8`, muted sepia (`#725E4A`) reaches 5.22:1, and the cinnabar chop accent (`#A63A2A`) reaches 5.47:1.
+
+### Base, surfaces, borders, and accents
+
+| Token | Role | Hex | OKLCH | Contrast on `#F4ECD8` |
+|---|---|---|---|---|
+| `background` | Aged rice-paper parchment | `#F4ECD8` | `oklch(0.944 0.0278 88.8)` | 1.00:1 |
+| `lighter_background` | Sunlit handmade paper (tooltips, cards) | `#FAF5E8` | `oklch(0.970 0.0180 89.4)` | 1.08:1 |
+| `dark_background` | Aged vellum (frosted bar at `0.85` alpha) | `#EADCC2` | `oklch(0.899 0.0379 83.0)` | 1.15:1 |
+| `darker_background` | Tea-stained parchment track | `#DCC8A6` | `oklch(0.841 0.0507 80.9)` | 1.39:1 |
+| `selection` | Antique ochre paper wash | `#E5CFA7` | `oklch(0.863 0.0583 82.4)` | 1.29:1 |
+| `foreground` | Sumi-e espresso ink | `#2B2118` | `oklch(0.257 0.0223 63.6)` | 13.38:1 |
+| `bright_foreground` | Concentrated pine-soot ink | `#1C140E` | `oklch(0.199 0.0175 58.4)` | 15.43:1 |
+| `light_foreground` | Warm walnut sepia | `#463628` | `oklch(0.346 0.0325 62.6)` | 9.81:1 |
+| `muted` | Diluted sepia ink wash | `#725E4A` | `oklch(0.496 0.0400 66.7)` | 5.22:1 |
+| `accent` / `icon_mark` | Cinnabar artist chop seal | `#A63A2A` | `oklch(0.500 0.1456 31.1)` | 5.47:1 |
+| `hyprland_active_border` | Cinnabar seal to antique gold | `#B84A32` to `#C49245` | `oklch(0.545 0.1490 34.4)` to `oklch(0.692 0.1095 79.1)` | border |
+| `hyprland_inactive_border` | Dry-brush parchment border | `#CBB796` | `oklch(0.785 0.0505 81.2)` | border |
+
+### Terminal ANSI 16 colors
+
+| Slot | Name | Hex | OKLCH | Contrast on `#F4ECD8` |
+|---|---|---|---|---|
+| Black (`0`) | Sumi espresso | `#2B2118` | `oklch(0.257 0.0223 63.6)` | 13.38:1 |
+| Bright Black (`8`) | Diluted ink wash | `#725E4A` | `oklch(0.496 0.0400 66.7)` | 5.22:1 |
+| Red (`1`) | Cinnabar vermilion | `#A63A2A` | `oklch(0.500 0.1456 31.1)` | 5.47:1 |
+| Bright Red (`9`) | Bright vermilion seal | `#C24C38` | `oklch(0.571 0.1556 31.8)` | 4.07:1 |
+| Green (`2`) | Aged pine moss | `#4F6B3E` | `oklch(0.494 0.0757 134.4)` | 5.09:1 |
+| Bright Green (`10`) | Warm olive moss | `#64854F` | `oklch(0.578 0.0871 134.0)` | 3.56:1 |
+| Yellow (`3`) | Antique ochre gold | `#96661C` | `oklch(0.548 0.1055 72.9)` | 4.23:1 |
+| Bright Yellow (`11`) | Sunlit amber moon | `#B07B26` | `oklch(0.622 0.1171 74.5)` | 3.13:1 |
+| Blue (`4`) | Weathered mineral patina | `#4A6362` | `oklch(0.479 0.0298 193.1)` | 5.48:1 |
+| Bright Blue (`12`) | Pale mineral wash | `#5C7877` | `oklch(0.551 0.0324 193.5)` | 4.05:1 |
+| Magenta (`5`) | Dried plum ink | `#7D4652` | `oklch(0.464 0.0765 6.5)` | 6.21:1 |
+| Bright Magenta (`13`) | Warm mulberry wash | `#965966` | `oklch(0.537 0.0817 6.4)` | 4.55:1 |
+| Cyan (`6`) | Oxidized bronze verdigris | `#476B58` | `oklch(0.495 0.0515 160.7)` | 5.08:1 |
+| Bright Cyan (`14`) | Warm bronze sage | `#5A826C` | `oklch(0.570 0.0562 159.9)` | 3.68:1 |
+| White (`7`) | Aged vellum | `#EADCC2` | `oklch(0.899 0.0379 83.0)` | 1.15:1 |
+| Bright White (`15`) | Handmade rice paper | `#FAF5E8` | `oklch(0.970 0.0180 89.4)` | 1.08:1 |
+
+---
+
+## What this theme ships
+
+This repository targets Omarchy 4.x and keeps executable files out of the root directory so `omarchy theme install` runs with no warnings.
+
+- `colors.toml`: Warm earthen light palette (`mode = "light"`). Omarchy templates generate configs for Hyprland borders, foot, Ghostty, Alacritty, Kitty, Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, and Claude/Pi.
+- `shell.toml`: Omarchy Shell surface overrides for the frosted `#EADCC2` top bar (`0.85` alpha), `#B84A32` cinnabar borders, `#C49245` notification countdowns, and `#E5CFA7` ochre selections.
+- `btop.theme`: Warm aged-parchment system monitor palette for CPU, memory, network, and disk graphs.
+- `extras/ghostty/Mochen`: Standalone warm parchment Ghostty theme.
+- `light.mode`: Light-mode marker file for older Omarchy versions.
+- `backgrounds/1-mochen.jpg`: Clean 2688x1512 sumi-e mountain wallpaper.
+- `backgrounds/intros/1-mochen.mp4`: 5.2-second warm amber-mist and ochre-moon boot intro (2560x1440, 24 fps, H.264).
+- `preview.png` and `previews/`: Palette preview, brush-calligraphy scroll banner (`墨塵獨行`), and looping WebP intro preview.
+
+---
+
+## Author and license
+
+Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`).  
+Licensed under the [MIT License](LICENSE).

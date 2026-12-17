@@ -1,0 +1,38 @@
+# Mochen (墨塵獨行): Warm Earthen Parchment Light Theme for Ghostty
+# Aged rice paper, sumi-e espresso ink, antique gold washes, and cinnabar artist seal.
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/Mochen ~/.config/ghostty/themes/Mochen
+#
+# Activate in ~/.config/ghostty/config:
+#   theme = Mochen
+
+background = #F4ECD8
+foreground = #2B2118
+
+cursor-color = #A63A2A
+cursor-text = #FAF5E8
+
+selection-background = #E5CFA7
+selection-foreground = #2B2118
+
+# Normal colors (0-7: warm sumi-e & mineral pigments on aged parchment)
+palette = 0=#2B2118
+palette = 1=#A63A2A
+palette = 2=#4F6B3E
+palette = 3=#96661C
+palette = 4=#4A6362
+palette = 5=#7D4652
+palette = 6=#476B58
+palette = 7=#EADCC2
+
+# Bright colors (8-15)
+palette = 8=#725E4A
+palette = 9=#C24C38
+palette = 10=#64854F
+palette = 11=#B07B26
+palette = 12=#5C7877
+palette = 13=#965966
+palette = 14=#5A826C
+palette = 15=#FAF5E8

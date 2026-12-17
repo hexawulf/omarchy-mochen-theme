@@ -1,0 +1,96 @@
+# mochen (墨塵獨行) — btop Light Warm Earthen Parchment Theme
+# Aged rice-paper canvas with sumi espresso, raw sienna, antique gold, moss ink, and cinnabar highlights.
+
+# Main background
+theme[main_bg]="#f4ecd8"
+
+# Main text color
+theme[main_fg]="#2b2118"
+
+# Title color for boxes
+theme[title]="#2b2118"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#a63a2a"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#e5cfa7"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#2b2118"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#725e4a"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#463628"
+
+# Background color of the percentage meters
+theme[meter_bg]="#eadcc2"
+
+# Misc colors for processes box
+theme[proc_misc]="#96661c"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#a65624"
+theme[mem_box]="#4f6b3e"
+theme[net_box]="#476b58"
+theme[proc_box]="#a63a2a"
+
+# Box divider line and small boxes line color
+theme[div_line]="#cbb796"
+
+# Temperature graph color (Moss Ink -> Antique Ochre -> Cinnabar Seal)
+theme[temp_start]="#4f6b3e"
+theme[temp_mid]="#96661c"
+theme[temp_end]="#a63a2a"
+
+# CPU graph colors (Antique Ochre -> Terracotta Sienna -> Cinnabar)
+theme[cpu_start]="#b07b26"
+theme[cpu_mid]="#a65624"
+theme[cpu_end]="#a63a2a"
+
+# Mem/Disk free meter
+theme[free_start]="#4f6b3e"
+theme[free_mid]="#476b58"
+theme[free_end]="#96661c"
+
+# Mem/Disk cached meter
+theme[cached_start]="#4a6362"
+theme[cached_mid]="#476b58"
+theme[cached_end]="#7d4652"
+
+# Mem/Disk available meter
+theme[available_start]="#b07b26"
+theme[available_mid]="#a65624"
+theme[available_end]="#a63a2a"
+
+# Mem/Disk used meter
+theme[used_start]="#6e492e"
+theme[used_mid]="#a65624"
+theme[used_end]="#a63a2a"
+
+# Download graph colors
+theme[download_start]="#476b58"
+theme[download_mid]="#4a6362"
+theme[download_end]="#7d4652"
+
+# Upload graph colors
+theme[upload_start]="#4f6b3e"
+theme[upload_mid]="#96661c"
+theme[upload_end]="#a63a2a"
+
+# Process box color gradient
+theme[process_start]="#96661c"
+theme[process_mid]="#a65624"
+theme[process_end]="#a63a2a"
+
+# Graph gradient colors (aged parchment to sumi espresso)
+theme[gradient_color_0]="#f4ecd8"
+theme[gradient_color_1]="#eadcc2"
+theme[gradient_color_2]="#dcc8a6"
+theme[gradient_color_3]="#725e4a"
+theme[gradient_color_4]="#463628"
+theme[gradient_color_5]="#2b2118"
+theme[gradient_color_6]="#a65624"
+theme[gradient_color_7]="#a63a2a"
