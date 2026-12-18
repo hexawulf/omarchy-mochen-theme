@@ -2,7 +2,7 @@
 
 > "Solitary Walk Through Ink and Dust." A warm earthen light theme for [Omarchy](https://omarchy.org/), inspired by sumi-e ink wash on aged rice paper.
 
-![mochen calligraphy concept artwork](previews/concept.jpg)
+![mochen live desktop](previews/desktop.jpg)
 
 ## The story of *Mòchén Dúxíng*
 
@@ -18,9 +18,9 @@ That quiet journey is **墨塵獨行 (*Mòchén Dúxíng*)**, a solitary walk th
 
 ## Previews
 
-| Scroll title artwork (`墨塵獨行`) | Palette and contrast preview (`omarchy agent look`) |
-|---|---|
-| ![mochen scroll artwork](previews/concept.jpg) | ![mochen palette preview](previews/palette.png) |
+| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Scroll title artwork (`墨塵獨行`) | Palette and contrast preview (`omarchy agent look`) |
+|---|---|---|
+| ![mochen live desktop](previews/desktop.jpg) | ![mochen scroll artwork](previews/concept.jpg) | ![mochen palette preview](previews/palette.png) |
 
 ### Boot and theme-switch intro
 
@@ -159,7 +159,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mochen.jpg` and `backgrounds/2-mochen-hexawulf.jpg`: Two 2688x1512 sumi-e mountain wallpapers (traditional seal and `0xWulf` seal variants).
 - `backgrounds/intros/`: 5.2-second warm amber-mist boot and wallpaper-switch intros (2560x1440, 24 fps, H.264) for both wallpapers.
-- `preview.png` and `previews/`: Palette preview, brush-calligraphy scroll banner (`墨塵獨行`), and looping WebP intro preview.
+- `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, brush-calligraphy scroll banner (`墨塵獨行`), and looping WebP intro preview.
 
 ---
 
