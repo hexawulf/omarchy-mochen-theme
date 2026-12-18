@@ -24,7 +24,7 @@ That quiet journey is **墨塵獨行 (*Mòchén Dúxíng*)**, a solitary walk th
 
 ### Boot and theme-switch intro
 
-Omarchy 4.5 and newer play [`backgrounds/intros/1-mochen.mp4`](backgrounds/intros/1-mochen.mp4) automatically at login or when you switch to **mochen**. Warm amber valley mist drifts across the aged parchment and clears onto the mountains, pine tree, and solitary robot. Select the preview below for the full 2560x1440 video.
+Omarchy 4.5 and newer play matching intro clips from `backgrounds/intros/` automatically at login, when you switch to **mochen**, or when you cycle wallpapers. Warm amber valley mist drifts across the aged parchment and clears onto the mountains, pine tree, and solitary robot. Select the preview below for the full 2560x1440 video.
 
 [![mochen amber-mist intro preview](previews/intro-mochen.webp)](backgrounds/intros/1-mochen.mp4)
 
@@ -41,7 +41,20 @@ omarchy theme set mochen
 
 You can also install from the Omarchy menu. Open **Install > Style > Theme**, paste the repository URL, and choose **Mochen** under **Style > Theme** (`Super + Ctrl + Shift + Space`).
 
-### 2. Optional Hyprland window metrics
+### 2. Switch wallpapers
+
+This theme ships two 2688x1512 wallpaper variants under `backgrounds/`:
+
+- `backgrounds/1-mochen.jpg`: Traditional carved seal chop in the lower-right margin (default).
+- `backgrounds/2-mochen-hexawulf.jpg`: Alternate variant with a carved `0xWulf` cinnabar seal.
+
+Cycle between them at any time with `Super + Ctrl + Space` or:
+
+```bash
+omarchy theme bg next
+```
+
+### 3. Optional Hyprland window metrics
 
 For security, `omarchy theme install` ignores `.lua` files from cloned repositories. Omarchy still applies active and inactive window border colors (`#B84A32` to `#C49245`, inactive `#CBB796`) directly from `colors.toml`. To add `10px` rounded corners, airy gaps, and soft warm shadows, put this block in `~/.config/hypr/looknfeel.lua`:
 
@@ -70,7 +83,7 @@ Then reload Hyprland:
 hyprctl reload && hyprctl configerrors
 ```
 
-### 3. Ghostty warm parchment theme (`Mochen`)
+### 4. Ghostty warm parchment theme (`Mochen`)
 
 [`extras/ghostty/Mochen`](extras/ghostty/Mochen) is a standalone warm earthen light theme for Ghostty. It lives under `extras/ghostty/` so `omarchy theme install` keeps it cleanly with no root terminal-config warnings.
 
@@ -144,8 +157,8 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `btop.theme`: Warm aged-parchment system monitor palette for CPU, memory, network, and disk graphs.
 - `extras/ghostty/Mochen`: Standalone warm parchment Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
-- `backgrounds/1-mochen.jpg`: Clean 2688x1512 sumi-e mountain wallpaper.
-- `backgrounds/intros/1-mochen.mp4`: 5.2-second warm amber-mist and ochre-moon boot intro (2560x1440, 24 fps, H.264).
+- `backgrounds/1-mochen.jpg` and `backgrounds/2-mochen-hexawulf.jpg`: Two 2688x1512 sumi-e mountain wallpapers (traditional seal and `0xWulf` seal variants).
+- `backgrounds/intros/`: 5.2-second warm amber-mist boot and wallpaper-switch intros (2560x1440, 24 fps, H.264) for both wallpapers.
 - `preview.png` and `previews/`: Palette preview, brush-calligraphy scroll banner (`墨塵獨行`), and looping WebP intro preview.
 
 ---
