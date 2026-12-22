@@ -164,7 +164,7 @@ Every surface, ink, and pigment draws from the aged rice paper, sumi-e mountains
 | Bright Red (`9`) | Bright vermilion seal | `#C24C38` | `oklch(0.571 0.1556 31.8)` | 4.07:1 |
 | Green (`2`) | Aged pine moss | `#4F6B3E` | `oklch(0.494 0.0757 134.4)` | 5.09:1 |
 | Bright Green (`10`) | Warm olive moss | `#64854F` | `oklch(0.578 0.0871 134.0)` | 3.56:1 |
-| Yellow (`3`) | Antique ochre gold | `#96661C` | `oklch(0.548 0.1055 72.9)` | 4.23:1 |
+| Yellow (`3`) | Antique ochre gold | `#906114` | `oklch(0.530 0.1053 73.5)` | 4.57:1 |
 | Bright Yellow (`11`) | Sunlit amber moon | `#B07B26` | `oklch(0.622 0.1171 74.5)` | 3.13:1 |
 | Blue (`4`) | Weathered mineral patina | `#4A6362` | `oklch(0.479 0.0298 193.1)` | 5.48:1 |
 | Bright Blue (`12`) | Pale mineral wash | `#5C7877` | `oklch(0.551 0.0324 193.5)` | 4.05:1 |

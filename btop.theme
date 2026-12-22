@@ -29,7 +29,7 @@ theme[graph_text]="#463628"
 theme[meter_bg]="#eadcc2"
 
 # Misc colors for processes box
-theme[proc_misc]="#96661c"
+theme[proc_misc]="#906114"
 
 # CPU, Memory, Network, Proc box outline colors
 theme[cpu_box]="#a65624"
