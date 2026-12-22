@@ -102,6 +102,35 @@ theme = Mochen
 
 If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comment out the `config-file = ?"~/.local/state/omarchy/current/theme/ghostty.conf"` line or map `mochen` inside an Omarchy `theme-set` hook. Reload open Ghostty windows with `omarchy-restart-terminal`.
 
+### 5. Optional Fastfetch theme
+
+[`extras/fastfetch/`](extras/fastfetch) holds a [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the lone walker, the ink mountains, the amber sun, the pine, and the red seal. The text colors come from the Ghostty theme in this repository.
+
+![Mochen Fastfetch theme in Ghostty](previews/fastfetch.png)
+
+An install from the Omarchy Marketplace can leave out the `extras/` folder, so clone the repository first:
+
+```bash
+git clone https://github.com/hexawulf/omarchy-mochen-theme.git
+mkdir -p ~/.config/fastfetch/themes/mochen
+cp omarchy-mochen-theme/extras/fastfetch/{config.jsonc,logo.txt} ~/.config/fastfetch/themes/mochen/
+```
+
+Show it once without changing your setup:
+
+```bash
+fastfetch -c ~/.config/fastfetch/themes/mochen/config.jsonc
+```
+
+To make it the default, save a copy of your current config and link the new one:
+
+```bash
+[ -e ~/.config/fastfetch/config.jsonc ] && mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.bak
+ln -s ~/.config/fastfetch/themes/mochen/config.jsonc ~/.config/fastfetch/config.jsonc
+```
+
+If you already use the Fastfetch hook from [Frost Echo](https://github.com/hexawulf/omarchy-frost-echo), skip the last step. The hook finds these files and switches to them when you select the theme.
+
 ---
 
 ## Warm earthen palette (OKLCH and hex)
@@ -156,6 +185,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `shell.toml`: Omarchy Shell surface overrides for the frosted `#EADCC2` top bar (`0.85` alpha), `#B84A32` cinnabar borders, `#C49245` notification countdowns, and `#E5CFA7` ochre selections.
 - `btop.theme`: Warm aged-parchment system monitor palette for CPU, memory, network, and disk graphs.
 - `extras/ghostty/Mochen`: Standalone warm parchment Ghostty theme.
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mochen.jpg` and `backgrounds/2-mochen-hexawulf.jpg`: Two 2688x1512 sumi-e mountain wallpapers (traditional seal and `0xWulf` seal variants).
 - `backgrounds/intros/`: 5.2-second warm amber-mist boot and wallpaper-switch intros (2560x1440, 24 fps, H.264) for both wallpapers.
