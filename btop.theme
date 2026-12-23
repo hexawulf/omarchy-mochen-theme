@@ -32,7 +32,7 @@ theme[meter_bg]="#eadcc2"
 theme[proc_misc]="#906114"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#a65624"
+theme[cpu_box]="#a45422"
 theme[mem_box]="#4f6b3e"
 theme[net_box]="#476b58"
 theme[proc_box]="#a63a2a"
@@ -47,7 +47,7 @@ theme[temp_end]="#a63a2a"
 
 # CPU graph colors (Antique Ochre -> Terracotta Sienna -> Cinnabar)
 theme[cpu_start]="#b07b26"
-theme[cpu_mid]="#a65624"
+theme[cpu_mid]="#a45422"
 theme[cpu_end]="#a63a2a"
 
 # Mem/Disk free meter
@@ -62,12 +62,12 @@ theme[cached_end]="#7d4652"
 
 # Mem/Disk available meter
 theme[available_start]="#b07b26"
-theme[available_mid]="#a65624"
+theme[available_mid]="#a45422"
 theme[available_end]="#a63a2a"
 
 # Mem/Disk used meter
 theme[used_start]="#6e492e"
-theme[used_mid]="#a65624"
+theme[used_mid]="#a45422"
 theme[used_end]="#a63a2a"
 
 # Download graph colors
@@ -82,7 +82,7 @@ theme[upload_end]="#a63a2a"
 
 # Process box color gradient
 theme[process_start]="#96661c"
-theme[process_mid]="#a65624"
+theme[process_mid]="#a45422"
 theme[process_end]="#a63a2a"
 
 # Graph gradient colors (aged parchment to sumi espresso)
@@ -92,5 +92,5 @@ theme[gradient_color_2]="#dcc8a6"
 theme[gradient_color_3]="#725e4a"
 theme[gradient_color_4]="#463628"
 theme[gradient_color_5]="#2b2118"
-theme[gradient_color_6]="#a65624"
+theme[gradient_color_6]="#a45422"
 theme[gradient_color_7]="#a63a2a"
