@@ -24,9 +24,11 @@ That quiet journey is **墨塵獨行 (*Mòchén Dúxíng*)**, a solitary walk th
 
 ### Boot and theme-switch intro
 
-Omarchy 4.5 and newer play matching intro clips from `backgrounds/intros/` automatically at login, when you switch to **mochen**, or when you cycle wallpapers. Warm amber valley mist drifts across the aged parchment and clears onto the mountains, pine tree, and solitary robot. Select the preview below for the full 2560x1440 video.
+The looping preview below shows the intro made for this theme. Warm amber valley mist drifts across the aged parchment and clears onto the mountains, pine tree, and solitary robot.
 
-[![mochen amber-mist intro preview](previews/intro-mochen.webp)](backgrounds/intros/1-mochen.mp4)
+The repository does not include the full video. Omarchy 4.5 and newer can play an intro at login and when you switch themes. To use your own clip, save it as `backgrounds/intros/1-mochen.mp4` in the theme folder. Each clip uses the file name of its wallpaper.
+
+![mochen amber-mist intro preview](previews/intro-mochen.webp)
 
 ---
 
@@ -184,11 +186,11 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `colors.toml`: Warm earthen light palette (`mode = "light"`). Omarchy templates generate configs for Hyprland borders, foot, Ghostty, Alacritty, Kitty, Neovim, Helix, VS Code, Obsidian, Qt, GTK, Chromium, and Claude/Pi.
 - `shell.toml`: Omarchy Shell surface overrides for the frosted `#EADCC2` top bar (`0.85` alpha), `#B84A32` cinnabar borders, `#C49245` notification countdowns, and `#E5CFA7` ochre selections.
 - `btop.theme`: Warm aged-parchment system monitor palette for CPU, memory, network, and disk graphs.
+- `chromium.theme`: Browser frame color that matches the top bar.
 - `extras/ghostty/Mochen`: Standalone warm parchment Ghostty theme.
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mochen.jpg` and `backgrounds/2-mochen-hexawulf.jpg`: Two 2688x1512 sumi-e mountain wallpapers (traditional seal and `0xWulf` seal variants).
-- `backgrounds/intros/`: 5.2-second warm amber-mist boot and wallpaper-switch intros (2560x1440, 24 fps, H.264) for both wallpapers.
 - `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, brush-calligraphy scroll banner (`墨塵獨行`), and looping WebP intro preview.
 
 ---
