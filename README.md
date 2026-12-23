@@ -24,11 +24,9 @@ That quiet journey is **墨塵獨行 (*Mòchén Dúxíng*)**, a solitary walk th
 
 ### Boot and theme-switch intro
 
-The looping preview below shows the intro made for this theme. Warm amber valley mist drifts across the aged parchment and clears onto the mountains, pine tree, and solitary robot.
+Omarchy 4.5 and newer play matching intro clips from `backgrounds/intros/` automatically at login, when you switch to **mochen**, or when you cycle wallpapers. Warm amber valley mist drifts across the aged parchment and clears onto the mountains, pine tree, and solitary robot. Select the preview below for the full 2560x1440 video.
 
-The repository does not include the full video. Omarchy 4.5 and newer can play an intro at login and when you switch themes. To use your own clip, save it as `backgrounds/intros/1-mochen.mp4` in the theme folder. Each clip uses the file name of its wallpaper.
-
-![mochen amber-mist intro preview](previews/intro-mochen.webp)
+[![mochen amber-mist intro preview](previews/intro-mochen.webp)](backgrounds/intros/1-mochen.mp4)
 
 ---
 
@@ -191,6 +189,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mochen.jpg` and `backgrounds/2-mochen-hexawulf.jpg`: Two 2688x1512 sumi-e mountain wallpapers (traditional seal and `0xWulf` seal variants).
+- `backgrounds/intros/`: 5.2-second warm amber-mist boot and wallpaper-switch intros (2560x1440, 24 fps, H.264) for both wallpapers.
 - `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, brush-calligraphy scroll banner (`墨塵獨行`), and looping WebP intro preview.
 
 ---
