@@ -21,18 +21,18 @@ selection-foreground = #2B2118
 palette = 0=#2B2118
 palette = 1=#A63A2A
 palette = 2=#4F6B3E
-palette = 3=#906114
-palette = 4=#4A6362
-palette = 5=#7D4652
-palette = 6=#476B58
+palette = 3=#83570E
+palette = 4=#2D5578
+palette = 5=#773F6B
+palette = 6=#1F6A61
 palette = 7=#EADCC2
 
 # Bright colors (8-15)
 palette = 8=#725E4A
 palette = 9=#C24C38
 palette = 10=#64854F
-palette = 11=#B07B26
-palette = 12=#5C7877
-palette = 13=#965966
-palette = 14=#5A826C
+palette = 11=#9C6A15
+palette = 12=#3D6C94
+palette = 13=#915284
+palette = 14=#2C8076
 palette = 15=#FAF5E8

@@ -20,9 +20,15 @@ That quiet journey is **墨塵獨行 (*Mòchén Dúxíng*)**, a solitary walk th
 
 ## Previews
 
-| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Scroll title artwork (`墨塵獨行`) | Palette and contrast preview (`omarchy agent look`) |
-|---|---|---|
-| ![mochen live desktop](previews/desktop.jpg) | ![mochen scroll artwork](previews/concept.jpg) | ![mochen palette preview](previews/palette.png) |
+| Live desktop (Hyprland, Omarchy Shell, Ghostty) | Scroll title artwork (`墨塵獨行`) |
+|---|---|
+| ![mochen live desktop](previews/desktop.jpg) | ![mochen scroll artwork](previews/concept.jpg) |
+
+| Ghostty ANSI & coding view | Tiled workflow, menu & notification |
+|---|---|
+| ![mochen Ghostty coding view](previews/ghostty-coding.png) | ![mochen tiled workflow](previews/workflow-tiled.png) |
+
+![mochen palette card](previews/palette.png)
 
 ### Boot and theme-switch intro
 
@@ -180,14 +186,14 @@ Every surface, ink, and pigment draws from the aged rice paper, sumi-e mountains
 | Bright Red (`9`) | Bright vermilion seal | `#C24C38` | `oklch(0.571 0.1556 31.8)` | 4.07:1 |
 | Green (`2`) | Aged pine moss | `#4F6B3E` | `oklch(0.494 0.0757 134.4)` | 5.09:1 |
 | Bright Green (`10`) | Warm olive moss | `#64854F` | `oklch(0.578 0.0871 134.0)` | 3.56:1 |
-| Yellow (`3`) | Antique ochre gold | `#906114` | `oklch(0.530 0.1053 73.5)` | 4.57:1 |
-| Bright Yellow (`11`) | Sunlit amber moon | `#B07B26` | `oklch(0.622 0.1171 74.5)` | 3.13:1 |
-| Blue (`4`) | Weathered mineral patina | `#4A6362` | `oklch(0.479 0.0298 193.1)` | 5.48:1 |
-| Bright Blue (`12`) | Pale mineral wash | `#5C7877` | `oklch(0.551 0.0324 193.5)` | 4.05:1 |
-| Magenta (`5`) | Dried plum ink | `#7D4652` | `oklch(0.464 0.0765 6.5)` | 6.21:1 |
-| Bright Magenta (`13`) | Warm mulberry wash | `#965966` | `oklch(0.537 0.0817 6.4)` | 4.55:1 |
-| Cyan (`6`) | Oxidized bronze verdigris | `#476B58` | `oklch(0.495 0.0515 160.7)` | 5.08:1 |
-| Bright Cyan (`14`) | Warm bronze sage | `#5A826C` | `oklch(0.570 0.0562 159.9)` | 3.68:1 |
+| Yellow (`3`) | Antique bronze gold | `#83570E` | `oklch(0.493 0.0996 73.1)` | 5.35:1 |
+| Bright Yellow (`11`) | Sunlit amber moon | `#9C6A15` | `oklch(0.563 0.1123 74.2)` | 3.98:1 |
+| Blue (`4`) | Mineral sumi-indigo | `#2D5578` | `oklch(0.437 0.0737 246.9)` | 6.65:1 |
+| Bright Blue (`12`) | Pale indigo wash | `#3D6C94` | `oklch(0.516 0.0820 246.0)` | 4.73:1 |
+| Magenta (`5`) | Mineral plum ink | `#773F6B` | `oklch(0.453 0.0982 335.6)` | 6.59:1 |
+| Bright Magenta (`13`) | Warm mulberry wash | `#915284` | `oklch(0.529 0.1072 335.1)` | 4.76:1 |
+| Cyan (`6`) | Celadon verdigris | `#1F6A61` | `oklch(0.477 0.0733 183.7)` | 5.42:1 |
+| Bright Cyan (`14`) | Pale celadon wash | `#2C8076` | `oklch(0.547 0.0811 184.1)` | 4.00:1 |
 | White (`7`) | Aged vellum | `#EADCC2` | `oklch(0.899 0.0379 83.0)` | 1.15:1 |
 | Bright White (`15`) | Handmade rice paper | `#FAF5E8` | `oklch(0.970 0.0180 89.4)` | 1.08:1 |
 
