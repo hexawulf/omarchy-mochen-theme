@@ -106,7 +106,7 @@ If your `~/.config/ghostty/config` loads Omarchy dynamic terminal theming, comme
 
 ### 5. Optional Fastfetch theme
 
-[`extras/fastfetch/`](extras/fastfetch) holds a [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the lone walker, the ink mountains, the amber sun, the pine, and the red seal. The text colors come from the Ghostty theme in this repository.
+[`extras/fastfetch/`](extras/fastfetch) holds a [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout with true-color pixel art. It shows the lone walker, the amber sun, the old pine, and the red seal. The text colors come from the Ghostty theme in this repository.
 
 ![Mochen Fastfetch theme in Ghostty](previews/fastfetch.png)
 
@@ -132,6 +132,20 @@ ln -s ~/.config/fastfetch/themes/mochen/config.jsonc ~/.config/fastfetch/config.
 ```
 
 To switch the layout with the theme, use `fastfetch-theme.sh` from [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras) instead of these steps.
+
+#### Compact layout for small screens
+
+The compact layout needs only 61 columns and 18 rows. It fits half of a 1366x768 laptop screen.
+
+![Mochen compact Fastfetch layout](previews/fastfetch-compact.png)
+
+```bash
+git clone https://github.com/hexawulf/omarchy-theme-extras.git
+cd omarchy-theme-extras
+./fastfetch-theme.sh install mochen --compact
+```
+
+To go back to the full layout, run the same command without `--compact`.
 
 ---
 
@@ -188,7 +202,7 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `btop.theme`: Warm aged-parchment system monitor palette for CPU, memory, network, and disk graphs.
 - `chromium.theme`: Browser frame color that matches the top bar.
 - `extras/ghostty/Mochen`: Standalone warm parchment Ghostty theme.
-- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme.
+- `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme, and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mochen.jpg` and `backgrounds/2-mochen-hexawulf.jpg`: Two 2688x1512 sumi-e mountain wallpapers (traditional seal and `0xWulf` seal variants).
 - `backgrounds/intros/`: 5.2-second warm amber-mist boot and wallpaper-switch intros (2560x1440, 24 fps, H.264) for both wallpapers.
