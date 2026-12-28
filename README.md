@@ -1,8 +1,12 @@
+<div align="center">
+
 # mochen: 墨塵獨行 (*Mòchén Dúxíng*)
 
-> "Solitary Walk Through Ink and Dust." A warm earthen light theme for [Omarchy](https://omarchy.org/), inspired by sumi-e ink wash on aged rice paper.
+"Solitary Walk Through Ink and Dust." A warm earthen light theme for [Omarchy](https://omarchy.org/), inspired by sumi-e ink wash on aged rice paper.
 
 [![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/mochen)
+
+</div>
 
 ![mochen live desktop](previews/desktop.jpg)
 
