@@ -20,19 +20,19 @@ selection-foreground = #2B2118
 # Normal colors (0-7: warm sumi-e & mineral pigments on aged parchment)
 palette = 0=#2B2118
 palette = 1=#A63A2A
-palette = 2=#4F6B3E
-palette = 3=#83570E
-palette = 4=#2D5578
+palette = 2=#466A49
+palette = 3=#673E00
+palette = 4=#2F5B8A
 palette = 5=#773F6B
-palette = 6=#1F6A61
+palette = 6=#00564F
 palette = 7=#EADCC2
 
 # Bright colors (8-15)
 palette = 8=#725E4A
 palette = 9=#C24C38
-palette = 10=#64854F
-palette = 11=#9C6A15
-palette = 12=#3D6C94
+palette = 10=#5C845F
+palette = 11=#835518
+palette = 12=#4374A9
 palette = 13=#915284
-palette = 14=#2C8076
+palette = 14=#1D6F67
 palette = 15=#FAF5E8

@@ -1,6 +1,6 @@
-# mochen (墨塵獨行 — Mòchén Dúxíng: "Solitary Walk Through Ink and Dust")
-# Warm earthen aged-parchment light theme built around backgrounds/1-mochen.jpg:
-# sumi-e espresso mountains, amber mist, raw sienna, antique gold, and a single cinnabar seal.
+# Mochen (墨塵獨行): "Solitary Walk Through Ink and Dust"
+# Light theme, colors from backgrounds/1-mochen.jpg:
+# aged parchment, sumi-e ink, and one cinnabar seal.
 mode = "light"
 
 accent = "#a63a2a"
@@ -8,7 +8,7 @@ selection = "#e5cfa7"
 selection_foreground = "#2b2118"
 muted = "#725e4a"
 
-# Active border: cinnabar artist seal (#B84A32) to muted antique gold (#C49245).
+# Active border: cinnabar #B84A32 to old gold #C49245.
 # Inactive border: warm dry-brush parchment (#CBB796).
 hyprland_active_border = "rgba(b84a32ee) rgba(c49245ee) 45deg"
 hyprland_inactive_border = "rgba(cbb796cc)"
@@ -24,22 +24,22 @@ light_foreground = "#463628"
 bright_foreground = "#1c140e"
 
 red = "#a63a2a"
-yellow = "#83570e"
+yellow = "#673e00"
 orange = "#a45422"
-green = "#4f6b3e"
-cyan = "#1f6a61"
-blue = "#2d5578"
+green = "#466a49"
+cyan = "#00564f"
+blue = "#2f5b8a"
 magenta = "#773f6b"
-brown = "#6e492e"
+brown = "#734340"
 
 bright_red = "#c24c38"
-bright_yellow = "#9c6a15"
-bright_green = "#64854f"
-bright_cyan = "#2c8076"
-bright_blue = "#3d6c94"
+bright_yellow = "#835518"
+bright_green = "#5c845f"
+bright_cyan = "#1d6f67"
+bright_blue = "#4374a9"
 bright_magenta = "#915284"
 
-# Traditional cinnabar-red artist chop mark for Omarchy app icons and boot splash.
+# Cinnabar seal red for app icons and boot splash.
 icon_mark = "#a63a2a"
 splash_accent = "#a63a2a"
 splash_foreground = "#2b2118"

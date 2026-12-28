@@ -157,7 +157,7 @@ To go back to the full layout, run the same command without `--compact`.
 
 ## Warm earthen palette (OKLCH and hex)
 
-Every surface, ink, and pigment draws from the aged rice paper, sumi-e mountains, amber mist, and cinnabar chop of `backgrounds/1-mochen.jpg`, with no cool grays or neon blues. Primary ink (`#2B2118`) reaches 13.38:1 WCAG contrast on `#F4ECD8`, muted sepia (`#725E4A`) reaches 5.22:1, and the cinnabar chop accent (`#A63A2A`) reaches 5.47:1.
+The surfaces, the ink, and the accent come from the aged rice paper, sumi-e mountains, amber mist, and cinnabar chop of `backgrounds/1-mochen.jpg`. There are no cool grays or neon blues. Primary ink (`#2B2118`) reaches 13.38:1 WCAG contrast on `#F4ECD8`, muted sepia (`#725E4A`) reaches 5.22:1, and the cinnabar chop accent (`#A63A2A`) reaches 5.47:1. Every normal ANSI color clears 5.22:1. The code colors stay clearly apart, also in simulated red-green color blindness.
 
 ### Base, surfaces, borders, and accents
 
@@ -184,16 +184,16 @@ Every surface, ink, and pigment draws from the aged rice paper, sumi-e mountains
 | Bright Black (`8`) | Diluted ink wash | `#725E4A` | `oklch(0.496 0.0400 66.7)` | 5.22:1 |
 | Red (`1`) | Cinnabar vermilion | `#A63A2A` | `oklch(0.500 0.1456 31.1)` | 5.47:1 |
 | Bright Red (`9`) | Bright vermilion seal | `#C24C38` | `oklch(0.571 0.1556 31.8)` | 4.07:1 |
-| Green (`2`) | Aged pine moss | `#4F6B3E` | `oklch(0.494 0.0757 134.4)` | 5.09:1 |
-| Bright Green (`10`) | Warm olive moss | `#64854F` | `oklch(0.578 0.0871 134.0)` | 3.56:1 |
-| Yellow (`3`) | Antique bronze gold | `#83570E` | `oklch(0.493 0.0996 73.1)` | 5.35:1 |
-| Bright Yellow (`11`) | Sunlit amber moon | `#9C6A15` | `oklch(0.563 0.1123 74.2)` | 3.98:1 |
-| Blue (`4`) | Mineral sumi-indigo | `#2D5578` | `oklch(0.437 0.0737 246.9)` | 6.65:1 |
-| Bright Blue (`12`) | Pale indigo wash | `#3D6C94` | `oklch(0.516 0.0820 246.0)` | 4.73:1 |
+| Green (`2`) | Aged pine green | `#466A49` | `oklch(0.487 0.0666 146.5)` | 5.22:1 |
+| Bright Green (`10`) | Pale pine green | `#5C845F` | `oklch(0.573 0.0718 146.4)` | 3.62:1 |
+| Yellow (`3`) | Antique dark bronze | `#673E00` | `oklch(0.403 0.0883 68.5)` | 7.87:1 |
+| Bright Yellow (`11`) | Antique bronze | `#835518` | `oklch(0.490 0.0954 68.8)` | 5.44:1 |
+| Blue (`4`) | Mineral sumi-indigo | `#2F5B8A` | `oklch(0.463 0.0912 251.8)` | 5.98:1 |
+| Bright Blue (`12`) | Pale indigo wash | `#4374A9` | `oklch(0.548 0.0989 251.7)` | 4.14:1 |
 | Magenta (`5`) | Mineral plum ink | `#773F6B` | `oklch(0.453 0.0982 335.6)` | 6.59:1 |
 | Bright Magenta (`13`) | Warm mulberry wash | `#915284` | `oklch(0.529 0.1072 335.1)` | 4.76:1 |
-| Cyan (`6`) | Celadon verdigris | `#1F6A61` | `oklch(0.477 0.0733 183.7)` | 5.42:1 |
-| Bright Cyan (`14`) | Pale celadon wash | `#2C8076` | `oklch(0.547 0.0811 184.1)` | 4.00:1 |
+| Cyan (`6`) | Celadon verdigris | `#00564F` | `oklch(0.408 0.0717 185.4)` | 7.30:1 |
+| Bright Cyan (`14`) | Pale celadon wash | `#1D6F67` | `oklch(0.492 0.0771 185.5)` | 5.06:1 |
 | White (`7`) | Aged vellum | `#EADCC2` | `oklch(0.899 0.0379 83.0)` | 1.15:1 |
 | Bright White (`15`) | Handmade rice paper | `#FAF5E8` | `oklch(0.970 0.0180 89.4)` | 1.08:1 |
 

@@ -29,54 +29,54 @@ theme[graph_text]="#463628"
 theme[meter_bg]="#eadcc2"
 
 # Misc colors for processes box
-theme[proc_misc]="#83570e"
+theme[proc_misc]="#673e00"
 
 # CPU, Memory, Network, Proc box outline colors
 theme[cpu_box]="#a45422"
-theme[mem_box]="#4f6b3e"
-theme[net_box]="#1f6a61"
+theme[mem_box]="#466a49"
+theme[net_box]="#00564f"
 theme[proc_box]="#a63a2a"
 
 # Box divider line and small boxes line color
 theme[div_line]="#cbb796"
 
 # Temperature graph color (Moss Ink -> Antique Ochre -> Cinnabar Seal)
-theme[temp_start]="#4f6b3e"
+theme[temp_start]="#466a49"
 theme[temp_mid]="#96661c"
 theme[temp_end]="#a63a2a"
 
 # CPU graph colors (Antique Ochre -> Terracotta Sienna -> Cinnabar)
-theme[cpu_start]="#9c6a15"
+theme[cpu_start]="#835518"
 theme[cpu_mid]="#a45422"
 theme[cpu_end]="#a63a2a"
 
 # Mem/Disk free meter
-theme[free_start]="#4f6b3e"
-theme[free_mid]="#1f6a61"
-theme[free_end]="#83570e"
+theme[free_start]="#466a49"
+theme[free_mid]="#00564f"
+theme[free_end]="#673e00"
 
 # Mem/Disk cached meter
-theme[cached_start]="#2d5578"
-theme[cached_mid]="#1f6a61"
+theme[cached_start]="#2f5b8a"
+theme[cached_mid]="#00564f"
 theme[cached_end]="#773f6b"
 
 # Mem/Disk available meter
-theme[available_start]="#9c6a15"
+theme[available_start]="#835518"
 theme[available_mid]="#a45422"
 theme[available_end]="#a63a2a"
 
 # Mem/Disk used meter
-theme[used_start]="#6e492e"
+theme[used_start]="#734340"
 theme[used_mid]="#a45422"
 theme[used_end]="#a63a2a"
 
 # Download graph colors
-theme[download_start]="#1f6a61"
-theme[download_mid]="#2d5578"
+theme[download_start]="#00564f"
+theme[download_mid]="#2f5b8a"
 theme[download_end]="#773f6b"
 
 # Upload graph colors
-theme[upload_start]="#4f6b3e"
+theme[upload_start]="#466a49"
 theme[upload_mid]="#96661c"
 theme[upload_end]="#a63a2a"
 

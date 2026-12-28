@@ -27,22 +27,22 @@
       "type": "command",
       "text": "version=$(omarchy-version) && echo \"Omarchy $version\"",
       "key": "",
-      "keyColor": "38;2;79;107;62"
+      "keyColor": "38;2;70;106;73"
     },
     {
       "type": "kernel",
       "key": "",
-      "keyColor": "38;2;79;107;62"
+      "keyColor": "38;2;70;106;73"
     },
     {
       "type": "wm",
       "key": "",
-      "keyColor": "38;2;79;107;62"
+      "keyColor": "38;2;70;106;73"
     },
     {
       "type": "packages",
       "key": "󰏖",
-      "keyColor": "38;2;79;107;62"
+      "keyColor": "38;2;70;106;73"
     },
     {
       "type": "cpu",
@@ -79,13 +79,13 @@
       "type": "command",
       "text": "up=$(cut -d. -f1 /proc/uptime); d=$((up / 86400)); h=$((up % 86400 / 3600)); m=$((up % 3600 / 60)); if [ \"$d\" -gt 0 ]; then omarchy-i18n agents.durationDaysHours \"$d\" \"$h\"; elif [ \"$h\" -gt 0 ]; then omarchy-i18n battery.durationHoursMinutes \"$h\" \"$m\"; else omarchy-i18n battery.durationMinutes \"$m\"; fi",
       "key": "󱫐",
-      "keyColor": "38;2;125;70;82"
+      "keyColor": "38;2;119;63;107"
     },
     {
       "type": "command",
-      "text": "theme=$(omarchy-theme-current); printf '%s  \\033[38;2;43;33;24m●\\033[38;2;74;99;98m●\\033[38;2;71;107;88m●\\033[38;2;79;107;62m●\\033[38;2;144;97;20m●\\033[38;2;166;58;42m●\\033[38;2;125;70;82m●\\033[38;2;90;130;108m●\\033[38;2;92;120;119m●\\033[0m\\n' \"$theme\"",
+      "text": "theme=$(omarchy-theme-current); printf '%s  \\033[38;2;43;33;24m●\\033[38;2;47;91;138m●\\033[38;2;0;86;79m●\\033[38;2;70;106;73m●\\033[38;2;103;62;0m●\\033[38;2;166;58;42m●\\033[38;2;119;63;107m●\\033[38;2;29;111;103m●\\033[38;2;67;116;169m●\\033[0m\\n' \"$theme\"",
       "key": "󰸌",
-      "keyColor": "38;2;125;70;82"
+      "keyColor": "38;2;119;63;107"
     },
     {
       "type": "custom",
