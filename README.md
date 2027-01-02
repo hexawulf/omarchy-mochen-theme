@@ -34,11 +34,37 @@ That quiet journey is **墨塵獨行 (*Mòchén Dúxíng*)**, a solitary walk th
 
 ![mochen palette card](previews/palette.png)
 
-### Boot and theme-switch intro
+### Mist intro and animated loop
 
-Omarchy 4.5 and newer play matching intro clips from `backgrounds/intros/` automatically at login, when you switch to **mochen**, or when you cycle wallpapers. Warm amber valley mist drifts across the aged parchment and clears onto the mountains, pine tree, and solitary robot. Select the preview below for the full 2560x1440 video.
+At login, when you switch to **mochen**, or when you cycle wallpapers, Omarchy plays the matching intro from `backgrounds/intros/` (5.2 seconds). Warm amber mist clears from the parchment and shows the mountains, the pine tree, and the solitary robot.
 
-[![mochen amber-mist intro preview](previews/intro-mochen.webp)](backgrounds/intros/1-mochen.mp4)
+Then the matching video from `backgrounds/loops/` plays without end (8 seconds). Mist drifts through the valleys, the river glints, and the five small birds flap their wings and glide. The robot, the pine tree, the seal, and the empty paper behind your windows stay still. You can [turn the animated wallpaper off or on](#disable-or-enable-the-animated-wallpaper) with one command.
+
+Google Veo 3.1 made the movement of the mist and the river. A script lays it over the original painting, so the brushwork and the paper stay the same. The birds move by calculation.
+
+| Mist intro (plays once) | Animated loop (plays continuously) |
+|---|---|
+| [![mochen amber-mist intro preview](previews/intro-mochen.webp)](backgrounds/intros/1-mochen.mp4) | [![mochen animated loop preview](previews/loop-mochen.webp)](backgrounds/loops/1-mochen.mp4) |
+
+#### Disable or enable the animated wallpaper
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a GeForce RTX 2080 Ti desktop, the card drew about 90 W with a loop and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ---
 
@@ -215,12 +241,13 @@ This repository targets Omarchy 4.x and keeps executable files out of the root d
 - `extras/fastfetch/`: Fastfetch layout (`config.jsonc`) and pixel art (`logo.txt`) that match the Ghostty theme, and a compact version of both (`config-compact.jsonc`, `logo-compact.txt`).
 - `light.mode`: Light-mode marker file for older Omarchy versions.
 - `backgrounds/1-mochen.jpg` and `backgrounds/2-mochen-hexawulf.jpg`: Two 2688x1512 sumi-e mountain wallpapers (traditional seal and `0xWulf` seal variants).
-- `backgrounds/intros/`: 5.2-second warm amber-mist boot and wallpaper-switch intros (2560x1440, 24 fps, H.264) for both wallpapers.
-- `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, brush-calligraphy scroll banner (`墨塵獨行`), and looping WebP intro preview.
+- `backgrounds/intros/`: 5.2-second warm amber-mist boot and wallpaper-switch intros (2688x1512, 24 fps, H.264, bt709, no audio, 5 MB each) for both wallpapers.
+- `backgrounds/loops/`: 8-second animated loops with drifting mist, a glinting river, and flying birds (2688x1512, 24 fps, H.264, bt709, no audio, 4.1 MB each) for both wallpapers.
+- `preview.png` and `previews/`: Live desktop (`1920x1080` preview), palette preview, brush-calligraphy scroll banner (`墨塵獨行`), and WebP previews of the intro and the loop.
 
 ---
 
 ## Author and license
 
-Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`).  
+Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`). Google Veo 3.1 made the motion clip for the animated loop.  
 Licensed under the [MIT License](LICENSE).
